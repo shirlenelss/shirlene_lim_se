@@ -1,6 +1,6 @@
 +++
 date = '2026-11-27T16:10:56+01:00'
-draft = true
+draft = false
 title = 'Linux space usage and some docker cleanup'
 tags = ["linux","homelab","docker"]
 +++
